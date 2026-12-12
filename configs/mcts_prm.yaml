@@ -1,0 +1,13 @@
+mcts:
+  num_simulations: 64
+  exploration_c_puct: 1.414
+  max_depth: 12
+
+calibration:
+  ensemble_size: 3
+  max_disagreement_std: 0.12
+  target_ece: 0.04
+
+curriculum:
+  min_pass_at_k: 0.15
+  max_pass_at_k: 0.75
